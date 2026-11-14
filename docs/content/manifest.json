@@ -1,0 +1,132 @@
+[
+ {
+  "id": "mde",
+  "name": "MDEconomy",
+  "blurb": "Economy, auction house, stalls, trading and jobs",
+  "pages": [
+   {
+    "slug": "installation",
+    "title": "Installation"
+   },
+   {
+    "slug": "configuration",
+    "title": "Configuration"
+   },
+   {
+    "slug": "economy",
+    "title": "Built-in economy"
+   },
+   {
+    "slug": "auctions",
+    "title": "Auctions, the sell screen and search"
+   },
+   {
+    "slug": "currencies",
+    "title": "Currencies"
+   },
+   {
+    "slug": "stalls",
+    "title": "Player stalls"
+   },
+   {
+    "slug": "trading",
+    "title": "Trading"
+   },
+   {
+    "slug": "jobs",
+    "title": "Jobs"
+   },
+   {
+    "slug": "economy-health",
+    "title": "Economy health and anti-abuse"
+   },
+   {
+    "slug": "staff",
+    "title": "Staff tools and importing"
+   },
+   {
+    "slug": "network",
+    "title": "Networks: one auction house on several servers"
+   },
+   {
+    "slug": "bedrock",
+    "title": "Bedrock players (Geyser)"
+   },
+   {
+    "slug": "discord",
+    "title": "Discord, translations and statistics"
+   },
+   {
+    "slug": "performance",
+    "title": "Performance and safety"
+   },
+   {
+    "slug": "faq",
+    "title": "FAQ & Troubleshooting"
+   }
+  ]
+ },
+ {
+  "id": "mdac",
+  "name": "MDAntiCheat",
+  "blurb": "Physics-based anti-cheat for Paper and Spigot",
+  "pages": [
+   {
+    "slug": "overview",
+    "title": "Overview"
+   },
+   {
+    "slug": "installation",
+    "title": "Installation"
+   },
+   {
+    "slug": "checks",
+    "title": "Checks"
+   },
+   {
+    "slug": "commands-and-permissions",
+    "title": "Commands & permissions"
+   },
+   {
+    "slug": "configuration",
+    "title": "Configuration"
+   },
+   {
+    "slug": "punishments",
+    "title": "Punishments"
+   },
+   {
+    "slug": "worlds-and-regions",
+    "title": "Worlds & regions"
+   },
+   {
+    "slug": "alerts-logs-discord",
+    "title": "Alerts, logs & Discord"
+   },
+   {
+    "slug": "dashboard",
+    "title": "Web dashboard"
+   },
+   {
+    "slug": "bedrock",
+    "title": "Bedrock players"
+   },
+   {
+    "slug": "packetevents",
+    "title": "PacketEvents"
+   },
+   {
+    "slug": "simulation",
+    "title": "Movement simulation"
+   },
+   {
+    "slug": "statistics",
+    "title": "Usage statistics (bStats)"
+   },
+   {
+    "slug": "troubleshooting",
+    "title": "Troubleshooting"
+   }
+  ]
+ }
+]
