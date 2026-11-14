@@ -1,0 +1,73 @@
+{
+  "categories": [
+    { "id": "plugins", "name": "Plugins", "icon": "&#129513;", "blurb": "Ready-made plugins for Spigot, Paper, Purpur and Folia." },
+    { "id": "configs", "name": "Server Configurations", "icon": "&#9881;", "blurb": "Complete, tested server setups: economy, ranks, shops and tuning." },
+    { "id": "textures", "name": "Texture Packs", "icon": "&#127912;", "blurb": "Resource packs and custom models for your server." },
+    { "id": "jars", "name": "Custom server.jar", "icon": "&#128230;", "blurb": "Tuned and customized server software builds." }
+  ],
+  "items": [
+    {
+      "category": "plugins",
+      "name": "MDEconomy",
+      "status": "available",
+      "summary": "Economy, auction house, rentable player stalls, trading and jobs in one jar for 1.16.5 – 26.x. Crash-safe, Folia native, with network sync and Bedrock forms.",
+      "tags": ["Spigot", "Paper", "Folia", "Bedrock", "MySQL / MongoDB"],
+      "links": [
+        { "label": "Read the docs", "href": "../docs/#/mde/installation" },
+        { "label": "Discord", "href": "https://discord.gg/chQDaW3QXc" },
+        { "label": "Issues & suggestions", "href": "https://github.com/Vasilew69/MDEconomy-Issues-and-Suggestions" }
+      ]
+    },
+    {
+      "category": "plugins",
+      "name": "MDAntiCheat",
+      "status": "available",
+      "summary": "A physics-based anti-cheat for Paper and Spigot, aware of legacy 1.8.9 clients through ViaVersion and of OldCombatMechanics.",
+      "tags": ["Paper", "Spigot", "PacketEvents", "ViaVersion"],
+      "links": [
+        { "label": "Read the docs", "href": "../docs/#/mdac/overview" },
+        { "label": "Discord", "href": "https://discord.gg/chQDaW3QXc" }
+      ]
+    },
+    {
+      "category": "plugins",
+      "name": "Custom plugin",
+      "status": "service",
+      "summary": "Need something that doesn't exist yet? I build custom items, abilities and gameplay to your spec.",
+      "tags": ["Custom work", "From $50"],
+      "links": [
+        { "label": "Order on Fiverr", "href": "https://www.fiverr.com/vasilew_/code-a-custom-minecraft-plugin-for-your-paper-or-spigot-server" }
+      ]
+    },
+    {
+      "category": "configs",
+      "name": "Monetized Paper server",
+      "status": "service",
+      "summary": "A Paper server set up with economy, ranks and shops, ready to earn.",
+      "tags": ["Paper", "Economy", "Ranks", "Shops", "From $45"],
+      "links": [
+        { "label": "Order on Fiverr", "href": "https://www.fiverr.com/vasilew_/make-you-professional-minecraft-server" }
+      ]
+    },
+    {
+      "category": "configs",
+      "name": "Prison server",
+      "status": "service",
+      "summary": "Mines, crates, PvP, ranks, KOTH, an online store and a vote system, configured together.",
+      "tags": ["Paper", "Prison", "Store"],
+      "links": [
+        { "label": "Ask about it", "href": "https://www.fiverr.com/vasilew_" }
+      ]
+    },
+    {
+      "category": "configs",
+      "name": "Modpack server",
+      "status": "service",
+      "summary": "Setup, fixes and optimization for NeoForge, Forge and Fabric modpack servers.",
+      "tags": ["NeoForge", "Forge", "Fabric"],
+      "links": [
+        { "label": "Ask about it", "href": "https://www.fiverr.com/vasilew_" }
+      ]
+    }
+  ]
+}
