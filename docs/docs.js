@@ -40,6 +40,8 @@
     nav.innerHTML = h + '</div>';
     var tg = document.getElementById('tg'), body = document.getElementById('navbody');
     if (window.matchMedia('(max-width:860px)').matches) body.style.display = 'none';
+    var on = nav.querySelector('a.on');
+    if (on && !window.matchMedia('(max-width:860px)').matches) nav.scrollTop = Math.max(0, on.offsetTop - nav.clientHeight / 2 + on.offsetHeight / 2);
     tg.onclick = function () { body.style.display = body.style.display === 'none' ? 'block' : 'none'; };
   }
 
@@ -109,6 +111,12 @@
     var p = location.hash.replace(/^#\/?/, '').split('/');
     if (p.length >= 2 && p[0] && p[1]) show(p[0], p[1], p[2]); else home();
   }
+
+  // show the scrollbar while scrolling
+  [nav, results].forEach(function (el) {
+    var t;
+    el.addEventListener('scroll', function () { el.classList.add('scrolling'); clearTimeout(t); t = setTimeout(function () { el.classList.remove('scrolling'); }, 900); }, { passive: true });
+  });
 
   // search
   var all = null;
