@@ -28,6 +28,9 @@ Everything lives in `plugins/MDAntiCheat/config.yml`. Apply changes with `/ac re
 | Velocity | `vertical-ratio`, `horizontal-ratio` | `0.75`, `0.9` | Share of the knockback a player must take |
 | ElytraFly | `hover-ticks` | `10` | Ticks of hovering allowed while gliding |
 | BoatFly | `max-hover-ticks` | `5` | Ticks a boat may hover in the air |
+| ImpulseCap | `test-mode` | `true` | Only log what it would flag, with the observed speed. Keep it on until you have watched the console on a live server, then tighten the limits to what real players reach |
+| ImpulseCap | `max-horizontal`, `max-vertical` | `6.0`, `5.0` | Most blocks per tick sideways, and upwards, a move may cover in the window after a riptide, wind charge or piston push |
+| ImpulseCap | `buffer` | `1` | Moves over a limit in a row before it flags |
 | Reach | `precise-leeway` | `0.05` | With PacketEvents: blocks allowed beyond the attack range (3 blocks in survival) |
 | Reach | `leeway` | `0.3` | Without PacketEvents: blocks allowed beyond the attack range |
 | Reach | `max-lag-compensation` | `1.0` | Most extra distance granted for the target moving during the attacker's ping |
@@ -90,7 +93,7 @@ where the default is not negative. Nothing is changed; fix the line and reload.
 | `punishment-preset` and `punishment-*` | `kick` | See [Punishments](punishments.md) |
 | `settings.min-tps` | `17.0` | Checks pause while TPS over the last second is below this (lag causes false flags) |
 | `settings.packet-movement` | `true` | With PacketEvents, run movement checks on every client tick |
-| `bedrock.*` | | See [Bedrock players](bedrock.md) |
+| `bedrock.*` | `log-only-checks: []` | Includes the Bedrock log-only observation list. See [Bedrock players](bedrock.md) |
 | `logs.*`, `discord.*` | | See [Alerts, logs & Discord](alerts-logs-discord.md) |
 | `alerts.enabled` | `true` | Send staff alerts |
 | `alerts.console` | `true` | Also print alerts in the console |

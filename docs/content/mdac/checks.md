@@ -1,6 +1,6 @@
 # Checks
 
-MDAntiCheat has 37 checks. Each check has its own section under `checks:` in `config.yml`, named in lower case (for example
+MDAntiCheat has 38 checks. Each check has its own section under `checks:` in `config.yml`, named in lower case (for example
 `checks.killaura`), and its own bypass permission `mdanticheat.bypass.<check>`. The settings of each
 check are listed in [Configuration](configuration.md).
 
@@ -20,6 +20,7 @@ check are listed in [Configuration](configuration.md).
 | ElytraFly | Elytra flight cheats: speeding, hovering, flying up without fireworks | Setback |
 | BoatFly | Flying or hovering in boats and other vehicles | Ejected |
 | Phase | Moving into or through solid blocks (NoClip, vclip through floors) | Setback |
+| ImpulseCap | Needs one-tick moves (PacketEvents). Moving faster than any vanilla impulse allows (6 blocks/tick sideways, 5 up) while the other movement checks stand down for a while after a riptide, a wind charge or a piston push. Closes the gap a cheater could hide in. Starts in [test mode](configuration.md): it only logs what it would flag | Flag |
 
 ## Combat
 

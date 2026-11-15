@@ -45,7 +45,7 @@ region where the check is turned off, are not logged, but `/ac sim` still counts
 |---|---|
 | Walking, sprinting, jumping, sneaking (and stopping at edges), eating, blocking, using a bow | Flowing water and lava (their current pushes the player) |
 | Stepping up blocks, knockback | Scaffolding, bubble columns, powder snow, dripleaf |
-| Cobwebs, berry bushes, soul sand, honey, slime, ice, beds | Boats and other vehicles, riptide, creative flying |
+| Cobwebs, berry bushes, soul sand, honey, slime, ice, beds | Boats and other vehicles, riptide, mace hits (smash, Wind Burst), creative flying |
 | Speed, Jump Boost, Slow Falling and Levitation; every movement attribute | |
 | Still water and lava: swimming, sinking, swimming up, Depth Strider, Dolphin's Grace, climbing out at the edge | |
 | Ladders, vines and other climbable blocks, open trapdoors on ladders | |

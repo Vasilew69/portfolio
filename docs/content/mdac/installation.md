@@ -19,7 +19,7 @@
 
 ## Installing
 
-1. Put `MDAntiCheat-2.1.0.jar` in your server's `plugins/` folder.
+1. Put `MDAntiCheat-2.2.0.jar` in your server's `plugins/` folder.
 2. Recommended: also put `packetevents-spigot-2.14.0.jar` (or newer) in `plugins/`.
 3. Start the server. No license key is needed. This creates `plugins/MDAntiCheat/config.yml`.
 4. The console should show:
