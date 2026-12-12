@@ -11,8 +11,8 @@ check are listed in [Configuration](configuration.md).
 | Speed | Moving faster than physics allows, including speed hacks only ~0.02 blocks per tick over | Setback |
 | Fly | Flying, hovering, gliding, air jumps, wall climbing (Spider), low-hop, fast fall | Setback |
 | NoFall | Faking ground to avoid fall damage; claiming to be airborne on the ground (anti-hunger) | Fall damage applied |
-| NoSlow | Full speed while eating, blocking, drawing a bow or sneaking, and through cobwebs, berry bushes, soul sand, honey and slime | Setback |
-| Sprint | Sprinting sideways or backwards (omni-sprint), sprinting while starving, Rage sprint without the forward key | Setback |
+| NoSlow | Full speed while eating, blocking, drawing a bow or sneaking, and through cobwebs, berry bushes, soul sand, honey and slime. Opt-in `checks.noslow.legacy-blocking-exempt` (off by default) stops NoSlow, Sprint and Simulation from judging a shield in use by a 1.8 client, see [Configuration](configuration.md) | Setback |
+| Sprint | Sprinting sideways or backwards (omni-sprint), sprinting while starving, Rage sprint without the forward key, starting to sprint while using an item (not for a shield in use by a 1.8 client when `checks.noslow.legacy-blocking-exempt` is on) | Setback |
 | Jesus | Walking or running on water and lava | Setback |
 | FastClimb | Climbing ladders, vines and scaffolding too fast | Setback |
 | Criticals | Critical hits from fake mini-jumps | Hit cancelled |

@@ -11,6 +11,7 @@ allowed to use.
 | `/ac info <player>` | Ping, Bedrock status and current violation levels | `mdanticheat.command.info` |
 | `/ac logs <player> [page]` | Violation history, also for offline players. Hover a row for time, ping and location; click to change page | `mdanticheat.command.logs` |
 | `/ac reset <player>` | Reset a player's violation levels | `mdanticheat.command.reset` |
+| `/ac exempt <player> <ticks>` | Skip the movement checks for a player for 1-200 ticks (20 = 1 second). For double-jump, launchpad and grapple plugins: run it from their command or click action right before they move the player. Plugins can call `MDAntiCheatPlugin#exempt(Player, int)` instead | `mdanticheat.command.exempt` |
 | `/ac checks` | List the checks and whether they're on | `mdanticheat.command.checks` |
 | `/ac reload` | Reload `config.yml` | `mdanticheat.command.reload` |
 | `/ac sim <player>` | [Movement simulation](simulation.md) stats: moves simulated and skipped, how many were off vanilla, the largest offset | `mdanticheat.command.sim` |
@@ -56,7 +57,7 @@ and it tracks at most 500 players per check (the oldest are dropped; the player 
 | `mdanticheat.admin` | Every command, plus alerts (not the bypasses) | op |
 | `mdanticheat.alerts` | Receive staff alerts (and toggle them with `/ac alerts`) | op |
 | `mdanticheat.command` | Use `/ac` at all (included in every command permission) | op |
-| `mdanticheat.command.<name>` | One command: `alerts`, `info`, `logs`, `reset`, `checks`, `reload`, `sim`, `testlog` | op |
+| `mdanticheat.command.<name>` | One command: `alerts`, `info`, `logs`, `reset`, `exempt`, `checks`, `reload`, `sim`, `testlog` | op |
 | `mdanticheat.bypass` | Bypass every check | no one |
 | `mdanticheat.bypass.<check>` | Bypass one check, for example `mdanticheat.bypass.fly` or `mdanticheat.bypass.simulation` | no one |
 

@@ -23,7 +23,11 @@ Everything lives in `plugins/MDAntiCheat/config.yml`. Apply changes with `/ac re
 | NoFall | `apply-damage` | `true` | Deal the avoided fall damage when the player lands |
 | NoFall | `air-spoof-ticks` | `10` | Ticks a player may claim to be airborne while standing on the ground |
 | NoSlow | `sneak`, `blocks` | `true` | Also check sneaking, and cobwebs, berry bushes, soul sand, honey and slime |
+| NoSlow | `legacy-blocking-exempt` | `false` | Opt-in compatibility option, also read by Sprint and Simulation. For servers where a plugin or emulation layer gives 1.8 clients (through ViaVersion) a server-side shield or blocking state while the client itself moves unslowed. While `true`, a shield in use by a client of protocol below 107 (1.8 and older) is not judged: no 0.2 slowdown in NoSlow and Simulation, no "started sprinting while using an item" in Sprint. Trade-off: a 1.8 client cheating NoSlow while sword-blocking is then not detected. Eating, bows, other items and clients from 1.9 on are judged as before. Not verified with a real 1.8.9 client |
 | Sprint | `max-angle` | `70` | Max angle (degrees) between where a sprinting player looks and where they accelerate |
+| Phase | `margin` | `0.03` | Blocks (0 to 0.2) the player's box is shrunk on each side before testing it against blocks. Larger = fewer false positives, but players can clip further into blocks |
+| Phase | `step-height` | `0.625` | Most a player may rise (0 to 1.0) in a forward move onto a stair, slab or head. 0 flags every step-up; 1.0 lets full-block steps through |
+| Phase | `sample-spacing` | `0.25` | Blocks (0.05 to 0.5) between the points tested along a move. Larger = cheaper, but a thin wall can be stepped over |
 | Jesus | `still-ticks` | `8` | Ticks a player may stay perfectly level on a liquid surface |
 | Velocity | `vertical-ratio`, `horizontal-ratio` | `0.75`, `0.9` | Share of the knockback a player must take |
 | ElytraFly | `hover-ticks` | `10` | Ticks of hovering allowed while gliding |
@@ -99,7 +103,7 @@ where the default is not negative. Nothing is changed; fix the line and reload.
 | `alerts.console` | `true` | Also print alerts in the console |
 | `alerts.cooldown-ms` | `500` | Minimum time between alerts for the same player and check |
 | `alerts.format` | see file | Alert text. Placeholders: `%player%`, `%check%`, `%info%`, `%vl%`, `%ping%` |
-| `messages.prefix` | see file | Prefix of command messages |
+| `messages.prefix` | see file | Prefix of command messages (can also be set in `messages.yml`, see [Punishments](punishments.md#messagesyml-alerts-errors-and-warnings)) |
 | `evidence.*` | | Suspicion scoring across checks, see [Punishments](punishments.md#evidence-scoring) |
 | `stealth.*` | `enabled: false` | No setbacks or cancels, delayed punishments, see [Punishments](punishments.md#stealth-mode) |
 | `dashboard.*` | `enabled: false` | The web dashboard, see [Web dashboard](dashboard.md) |

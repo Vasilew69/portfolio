@@ -79,6 +79,7 @@ checks:
     log-threshold: 0.03      # offsets above this count towards the buffer
     buffer: 6                # large offsets needed close together before a flag
     instant-threshold: 0.5   # offsets above this flag at once
+    ignore-types: []         # cheat types that never flag, e.g. [FastClimb] or [Step, Speed]
     punish-vl: 0
     debug: false             # log every off move and a summary per player (testing)
 ```
@@ -88,3 +89,18 @@ checks:
 Play on a test server with `/ac sim <yourname> live` on: walk, sprint-jump, sneak to edges, walk
 on soul sand, slime and ice, and fight. Red lines during legit play are what needs tuning; send
 them (or the `/ac sim` output) in a [false positive report](https://github.com/Vasilew69/MDAntiCheat-Issues-And-suggestions/issues/new?template=1-false_positive.yml).
+
+## Ignoring a cheat type
+
+If one type keeps false-flagging on your server (say ladders or vines with a plugin or client that
+moves differently), list it in `ignore-types`; the other types still flag:
+
+```yaml
+simulation:
+  ignore-types: [FastClimb]
+```
+
+Use the name after `type=` in the alert. A combined type like `Fly/HighJump` matches either name.
+
+`threshold` is also the floor for flags: if you raise it above `log-threshold` or `instant-threshold`,
+those are raised to it, so nothing flags below `threshold`.
